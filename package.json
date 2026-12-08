@@ -1,0 +1,45 @@
+{
+  "name": "dsh-regrevia",
+  "version": "0.1.1",
+  "description": "Four DSH plugins that make an agent see and act: read any page or video, drive the Chrome you are signed in to, hot-reload without restarting, and keep one tab instead of a browser window.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "meta",
+    "bundle",
+    "browser",
+    "hot-reload",
+    "mcp"
+  ],
+  "license": "MIT",
+  "author": "regrevia",
+  "homepage": "https://github.com/regrevia/dsh-regrevia#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/regrevia/dsh-regrevia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/regrevia/dsh-regrevia/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "icon.png",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "dsh-inner-browser-use": "^0.47.101",
+    "dsh-unlag": "^1.17.16",
+    "envoy-dsh": "^0.1.69",
+    "oxrail-dsh": "^0.2.1"
+  }
+}

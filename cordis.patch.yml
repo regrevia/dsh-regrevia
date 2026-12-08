@@ -1,0 +1,13 @@
+# dsh-regrevia — meta bundle layer.
+#
+# This package carries no plugin code of its own: it installs four packages and
+# each of those declares its own `dsh.bundle.patch`, so the rows (envoy-mcp,
+# oxrail-mcp, unlag, the inner browser tab) arrive from those layers in the
+# order `dsh.profile.bundles` lists them.
+#
+# The file is present and deliberately empty so this package resolves as a
+# profile layer instead of a plain dependency: a package without
+# `dsh.bundle.patch` is dropped from `dsh.profile.bundles` with a warning
+# ("declares no dsh.bundle — installed as a plain dependency, not a profile
+# layer") and never contributes a layer.
+[]
