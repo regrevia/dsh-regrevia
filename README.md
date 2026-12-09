@@ -3,7 +3,7 @@
 Four DSH plugins that make an agent see and act. One install.
 
 ```bash
-dsh plugin add dsh-regrevia
+dsh plugin --profile desktop add dsh-regrevia   # use --profile web for dsh web
 ```
 
 | package | what it does |
