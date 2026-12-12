@@ -16,4 +16,6 @@ dsh plugin --profile web add dsh-regrevia       # dsh web
 
 Installing this package installs all four; each one also installs alone.
 
+Every plugin published here, each with its install line: <https://regrevia.com/plugins/>
+
 MIT.
