@@ -1,6 +1,6 @@
 {
   "name": "dsh-regrevia",
-  "version": "0.1.8",
+  "version": "0.1.11",
   "description": "Four DSH plugins that make an agent see and act: read any page or video, drive the Chrome you are signed in to, hot-reload without restarting, and keep one tab instead of a browser window.",
   "keywords": [
     "dsh",
@@ -38,9 +38,9 @@
     }
   },
   "dependencies": {
-    "dsh-inner-browser-use": "^0.47.102",
+    "dsh-inner-browser-use": "^0.47.105",
     "dsh-unlag": "^1.17.19",
     "envoy-dsh": "^0.1.71",
-    "oxrail-dsh": "^0.2.8"
+    "oxrail-dsh": "^0.2.11"
   }
 }
